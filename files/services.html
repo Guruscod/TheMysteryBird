@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Services | Documents, Visas, Travel & Printing | The Mystry Bed</title>
+<meta name="description" content="Search every service: passport and birth certificate assistance, US and Schengen visa support, flight and hotel booking, graphic design, banner and T-shirt printing in Accra, Ghana.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.example.com/services.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Our Services | The Mystry Bed">
+<meta property="og:description" content="Documents, visa support, travel, design and printing in Accra, Ghana.">
+<meta property="og:url" content="https://www.example.com/services.html">
+<meta property="og:image" content="https://www.example.com/social-share.jpg">
+<link rel="icon" type="image/png" href="images/The mystery birdLogo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="The Mystery Bird home">
+  <img src="images/The mystery birdLogo.jpg" alt="" width="44" height="44">
+  <span>The Mystery Bird</span>
+</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    <nav class="site-nav" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-btn" aria-expanded="false" aria-controls="svcMenu">Our Services <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <ul class="dropdown" id="svcMenu">
+            <li><a href="services.html#grp-docs">Government Documents</a></li>
+            <li><a href="services.html#grp-us">Visa &amp; Immigration</a></li>
+            <li><a href="services.html#grp-schengen">Schengen Visa</a></li>
+            <li><a href="services.html#grp-travel">Travel &amp; Opportunities</a></li>
+            <li><a href="services.html#grp-print">Design &amp; Printing</a></li>
+            <li><a href="services.html#grp-other">Other Services</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="about.html#how">How It Works</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-wa" data-wa="general" href="https://wa.me/233542972305" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Enquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero has-overlap">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Home</a> / Our Services</p>
+      <h1>Our Services</h1>
+      <p>Search or filter every service we assist with, then enquire on WhatsApp in one tap.</p>
+    </div>
+  </section>
+
+  <section class="search-section" id="search" aria-labelledby="searchTitle">
+    <div class="container">
+      <div class="search-box">
+        <h2 id="searchTitle" class="search-title">Find a service</h2>
+        <label for="serviceSearch" class="visually-hidden">Search services</label>
+        <input type="search" id="serviceSearch" autocomplete="off" placeholder="Search for a service, e.g. passport, affidavit or banner printing...">
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All Services</button>
+          <button class="chip" data-filter="docs" aria-pressed="false">Documents</button>
+          <button class="chip" data-filter="us" aria-pressed="false">US Immigration</button>
+          <button class="chip" data-filter="schengen" aria-pressed="false">Schengen Visa</button>
+          <button class="chip" data-filter="travel" aria-pressed="false">Travel</button>
+          <button class="chip" data-filter="print" aria-pressed="false">Design &amp; Printing</button>
+        </div>
+        <p id="searchStatus" class="search-status" role="status" aria-live="polite"></p>
+        <ul id="searchResults" class="results" hidden></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="directory" aria-labelledby="dirTitle">
+    <div class="container">
+      <h2 id="dirTitle">Service Directory</h2>
+      <p class="section-intro">Select Enquire next to a service to open WhatsApp with that service already named in your message. We are a private provider: official decisions, fees and processing times are set by the relevant authorities. Contact us to confirm availability, requirements, fees and estimated processing times.</p>
+
+      <div class="group" id="grp-docs" data-cat="docs">
+        <h3><button class="acc-btn" aria-expanded="true" aria-controls="p-docs">Government Documents &amp; Civil Registration</button></h3>
+        <div class="acc-panel" id="p-docs">
+          <p class="note">We assist with preparing applications. We do not promise approval, official issuance or processing times.</p>
+          <ul class="svc-list">
+            <li data-id="passport">Online passport application assistance</li>
+            <li data-id="birth-cert">Birth certificate applications</li>
+            <li data-id="death-cert">Death certificate applications</li>
+            <li data-id="affidavit">Affidavit assistance</li>
+            <li data-id="drivers-licence">Driver's licence application assistance</li>
+            <li data-id="momo-sim">MTN MoMo agent SIM registration</li>
+          </ul>
+          <h4>Gazette services</h4>
+          <ul class="svc-list">
+            <li data-id="gazette-change-name">Gazette: change of name</li>
+            <li data-id="gazette-correct-name">Gazette: correction of name</li>
+            <li data-id="gazette-correct-pob">Gazette: correction of place of birth</li>
+            <li data-id="gazette-confirm-pob">Gazette: confirmation of place of birth</li>
+            <li data-id="gazette-chief">Gazette: Chief or Queen Mother related services</li>
+            <li data-id="gazette-marriage-officer">Gazette: appointment of marriage officer</li>
+            <li data-id="gazette-worship">Gazette: public place of worship related services</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="group" id="grp-us" data-cat="us">
+        <h3><button class="acc-btn" aria-expanded="true" aria-controls="p-us">Visa, Immigration &amp; Consular Services</button></h3>
+        <div class="acc-panel" id="p-us">
+          <p class="note">We help prepare applications and book appointments where available. Decisions are made only by the relevant government authority. We do not offer reserved appointments or guarantee approval.</p>
+          <ul class="svc-list">
+            <li data-id="ds160">DS-160 application assistance</li>
+            <li data-id="ds260">DS-260 application assistance</li>
+            <li data-id="us-immigration">US immigration visa assistance</li>
+            <li data-id="early-appointment">Early appointment booking assistance for all visa categories (subject to availability and rules)</li>
+            <li data-id="us-citizen">US citizen services</li>
+            <li data-id="us-passport">US passport applications (new and renewal)</li>
+            <li data-id="crba">Consular Report of Birth Abroad (CRBA) assistance for eligible children</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="group" id="grp-schengen" data-cat="schengen">
+        <h3><button class="acc-btn" aria-expanded="true" aria-controls="p-schengen">Schengen Visa Services</button></h3>
+        <div class="acc-panel" id="p-schengen">
+          <p class="note">Requirements depend on the destination country, your circumstances and current consular procedures.</p>
+          <ul class="svc-list">
+            <li data-id="schengen-application">Schengen visa application assistance</li>
+            <li data-id="schengen-appointment">Schengen visa appointment booking assistance</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="group" id="grp-travel" data-cat="travel">
+        <h3><button class="acc-btn" aria-expanded="true" aria-controls="p-travel">Travel, Flights, Hotels &amp; International Opportunities</button></h3>
+        <div class="acc-panel" id="p-travel">
+          <p class="note">Booking travel is separate from work or study application assistance. We do not promise jobs, admission, visas or migration outcomes.</p>
+          <ul class="svc-list">
+            <li data-id="flights">Flight reservations and booking assistance</li>
+            <li data-id="hotels">Hotel reservations</li>
+            <li data-id="travel-services">Travel services</li>
+            <li data-id="work-abroad">Work abroad guidance and application assistance</li>
+            <li data-id="study-abroad">Study abroad guidance and application assistance</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="group" id="grp-print" data-cat="print">
+        <h3><button class="acc-btn" aria-expanded="true" aria-controls="p-print">Graphic Design &amp; Printing</button></h3>
+        <div class="acc-panel" id="p-print">
+          <ul class="svc-list">
+            <li data-id="graphic-design">Graphic design</li>
+            <li data-id="flyer-design">Flyer design</li>
+            <li data-id="banner-printing">Banner printing</li>
+            <li data-id="tshirt-printing">T-shirt printing</li>
+            <li data-id="photocopying">Photocopying</li>
+            <li data-id="document-printing">Document printing</li>
+            <li data-id="general-printing">General printing services</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="group" id="grp-other" data-cat="other">
+        <h3><button class="acc-btn" aria-expanded="true" aria-controls="p-other">Other Services &amp; General Enquiries</button></h3>
+        <div class="acc-panel" id="p-other">
+          <p class="note">More related services may be added over time. Contact us to confirm availability, requirements, fees and estimated processing times.</p>
+          <ul class="svc-list">
+            <li data-id="general-enquiry">General enquiry</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="showcase" aria-labelledby="showTitle">
+    <div class="container">
+      <h2 id="showTitle">Graphic Design &amp; Printing Showcase</h2>
+      <p class="section-intro">Illustrative sample categories, not previous client work. Real examples can replace these tiles later.</p>
+      <div class="grid grid-4">
+        <figure class="tile tile-flyer"><div class="art" aria-hidden="true"></div><figcaption>Flyers (sample)</figcaption></figure>
+        <figure class="tile tile-banner"><div class="art" aria-hidden="true"></div><figcaption>Banners (sample)</figcaption></figure>
+        <figure class="tile tile-shirt"><div class="art" aria-hidden="true"></div><figcaption>T-shirts (sample)</figcaption></figure>
+        <figure class="tile tile-doc"><div class="art" aria-hidden="true"></div><figcaption>Document printing (sample)</figcaption></figure>
+      </div>
+      <p><a class="btn btn-teal" data-wa="custom-print" href="https://wa.me/233XXXXXXXXX" target="_blank" rel="noopener noreferrer">Request a custom design or print</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong class="footer-name">The Mystry Bed</strong><p>Documentation, travel, design and printing support in Accra, Ghana.</p>
+      <p class="disclaimer">The Mystry Bed is a private service provider. It is not a government agency, embassy or consulate and does not issue visas or official documents.</p></div>
+    <div><strong>Quick links</strong><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Our services</a></li><li><a href="about.html">About us</a></li><li><a href="about.html#how">How it works</a></li><li><a href="contact.html#faq">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><strong>Categories</strong><ul><li><a href="services.html#grp-docs">Government documents</a></li><li><a href="services.html#grp-us">Visa &amp; immigration</a></li><li><a href="services.html#grp-schengen">Schengen visa</a></li><li><a href="services.html#grp-travel">Travel</a></li><li><a href="services.html#grp-print">Design &amp; printing</a></li></ul></div>
+    <div><strong>Follow us</strong><ul>
+      <li><a href="#" data-social="facebook">Facebook</a></li><li><a href="#" data-social="instagram">Instagram</a></li><li><a href="#" data-social="tiktok">TikTok</a></li>
+      <li><a href="contact.html#privacy">Privacy notice (placeholder)</a></li><li><a href="about.html#terms">Terms of service (placeholder)</a></li></ul></div>
+  </div>
+  <p class="copyright container">&copy; <span id="year">2026</span> The Mystry Bed. All rights reserved.</p>
+</footer>
+
+<a class="wa-float" data-wa="general" href="https://wa.me/233XXXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="Chat with The Mystry Bed on WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="wa-tip">Chat with us on WhatsApp</span>
+</a>
+<button class="to-top" id="toTop" aria-label="Back to top" hidden><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+<script src="script.js" defer></script>
+</body>
+</html>
