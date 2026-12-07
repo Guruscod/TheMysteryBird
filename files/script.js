@@ -1,5 +1,5 @@
 /* =========================================================
-   The Mystry Bed - shared script (runs on every page)
+   The Mystery Bird - shared script (runs on every page)
    Every feature checks that its elements exist first, so
    one file safely serves index, services, about and contact.
    ========================================================= */
@@ -7,11 +7,11 @@
 /* ===== CONFIGURATION: EDIT THESE BEFORE PUBLISHING ===== */
 const CONFIG = {
   // REPLACE: international format, digits only (no +, spaces or hyphens). Example: 233201234567
-  whatsappNumber: '233XXXXXXXXX',
+  whatsappNumber: '233542972305',
   // REPLACE: used for the phone link on the Contact page
-  phoneTel: '+233XXXXXXXXX',
-  greeting: 'Hello The Mystry Bed, I would like to enquire about your services. Please assist me.',
-  customPrintMessage: 'Hello The Mystry Bed, I would like to request a custom design or printing service. Please share the options, costs and timing.',
+  phoneTel: '+233542972305',
+  greeting: 'Hello The Mystery Bird, I would like to enquire about your services. Please assist me.',
+  customPrintMessage: 'Hello The Mystery Bird, I would like to request a custom design or printing service. Please share the options, costs and timing.',
   // Add full URLs to switch the footer social links on
   social: { facebook: '', instagram: '', tiktok: '' },
   // Services shown in "Popular Services" on the home page (use ids from SERVICES)
@@ -32,7 +32,7 @@ const CATEGORIES = {
 function svc(id, name, cat, desc, keywords) {
   return {
     id, name, cat, desc, keywords,
-    msg: 'Hello The Mystry Bed, I would like to enquire about ' + name + '. Please provide the requirements, fees, and estimated processing time.'
+    msg: 'Hello The Mystery Bird, I would like to enquire about ' + name + '. Please provide the requirements, fees, and estimated processing time.'
   };
 }
 
@@ -105,7 +105,7 @@ function initWhatsAppLinks() {
     a.rel = 'noopener noreferrer';
   });
   if (numberIsPlaceholder()) {
-    console.warn('The Mystry Bed: set CONFIG.whatsappNumber in script.js before publishing.');
+    console.warn('The Mystery Bird: set CONFIG.whatsappNumber in script.js before publishing.');
   }
 }
 
@@ -423,7 +423,7 @@ function initForm() {
       return;
     }
     const s = byId(service.value);
-    let msg = 'Hello The Mystry Bed, my name is ' + fName.value.trim() + '. I would like to enquire about ' + s.name +
+    let msg = 'Hello The Mystery Bird, my name is ' + fName.value.trim() + '. I would like to enquire about ' + s.name +
       ' (' + CATEGORIES[s.cat] + '). You can reach me on ' + contact + '.';
     if (fMsg.value.trim()) msg += ' Note: ' + fMsg.value.trim();
     msg += ' Please provide the requirements, fees, and estimated processing time.';
